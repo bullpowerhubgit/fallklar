@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ruff_cache/
+
+# Lokale Exporte aus dem Demonstrator
+fallklar-pruefbericht*.json
+fallklar-pruefliste*.csv
+
+# Betriebssystem / Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
