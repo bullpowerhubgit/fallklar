@@ -42,7 +42,7 @@ python -m unittest -v                          # Suchlogik und Start der Oberfl�
 python3 ../.github/scripts/check_pages.py      # Browser-Fassung: HTML und Skript-Syntax
 ```
 
-Beides läuft automatisch bei jedem Push über GitHub Actions (Python 3.11 und 3.12, dazu `ruff`).
+Beides lässt sich als Workflow „Prüfung" über GitHub Actions starten (Python 3.11 und 3.12, dazu `ruff`).
 
 ## Bewusste Grenzen
 
