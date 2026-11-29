@@ -1,0 +1,13 @@
+# Lokale Streamlit-Konfiguration für den FallKlar-Demonstrator.
+# Wird nur geladen, wenn die App aus diesem Ordner gestartet wird.
+
+[browser]
+# Keine Nutzungsstatistik an Streamlit senden.
+gatherUsageStats = false
+
+[server]
+# Nur auf dem eigenen Rechner erreichbar, nicht im Netzwerk.
+address = "localhost"
+headless = true
+# Upload-Grenze in MB, passend zur Prüfung in app.py (5 MB je Datei).
+maxUploadSize = 5

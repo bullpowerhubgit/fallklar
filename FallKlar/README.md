@@ -36,7 +36,7 @@ Im Browser die vom Terminal angezeigte lokale Adresse öffnen. Terminal geöffne
 - Manuelle Entscheidung und Prüfnotiz pro Checklistenpunkt.
 - Rückfrageentwurf nur für manuell bestätigte fehlende Unterlagen; kein Versand.
 - JSON-Bericht mit Dokument-Hashes und CSV-Export.
-- Sechs automatisierte Tests der Suchlogik.
+- Sechs automatisierte Tests der Suchlogik und zwei Starttests der Oberfläche.
 
 ## Tests
 ```
@@ -55,4 +55,4 @@ Keine Aufrufe externer KI-Anbieter. Streamlit-Nutzungsstatistik ist in der Konfi
 Fachliche Anforderungen, Datenschutz und KDG/DSGVO-Anwendbarkeit, Verträge, Berechtigungen, Verschlüsselung, Protokollierung, Löschung, Sicherheitsprüfung, Betriebsverantwortung und regulatorische Zweckbestimmung mit qualifizierten Verantwortlichen klären. Das Paket ist keine Rechtsberatung.
 
 ## Validierungsstatus
-Suchlogik wird durch sechs mitgelieferte Tests geprüft. Die vollständige Streamlit-Oberfläche und PDF-Verarbeitung müssen nach Installation vor Ort getestet werden. Nicht als vollständig end-to-end-getestet ausgeben.
+Suchlogik wird durch sechs mitgelieferte Tests geprüft; zwei weitere Tests prüfen, dass die Oberfläche fehlerfrei startet und eine ungültige Checkliste meldet. Datei-Upload, PDF-Verarbeitung und Export in der Oberfläche müssen nach Installation vor Ort getestet werden. Nicht als vollständig end-to-end-getestet ausgeben.

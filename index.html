@@ -6,6 +6,8 @@
 <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
 <title>FallKlar</title>
+<meta name="description" content="FallKlar – Demonstrator: Unterlagen gegen eine Checkliste prüfen, Fundstellen ansehen, der Mensch entscheidet. Läuft im Browser, nur erfundene Testdaten.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E🗂️%3C/text%3E%3C/svg%3E">
 <style>
   :root{
     --bg:#0e1116; --panel:#161b22; --panel2:#1c2230; --line:#2a313c;
@@ -77,10 +79,10 @@
     <p class="hint">Die Einrichtung legt fest, welche Unterlagen erforderlich sind. Begriffe sind nur <b>Suchhinweise</b> – Negationen oder fachliche Zusammenhänge werden nicht verstanden (auch „Einwilligung fehlt" löst einen Treffer aus).</p>
     <div id="checkliste"></div>
     <div style="margin:8px 0"><button class="sec" onclick="clZeile()">+ Prüfpunkt</button></div>
-    <label>Fiktive Vorgangskennung</label>
+    <label for="caseId">Fiktive Vorgangskennung</label>
     <input type="text" id="caseId" value="TEST-001" maxlength="80" style="max-width:260px">
     <div class="chk"><input type="checkbox" id="ack"> <label for="ack" style="margin:0;color:var(--txt)">Ich verwende <b>ausschließlich erfundene Testdaten</b> (keine echten Personen/Dokumente).</label></div>
-    <label>Dokumente hochladen (PDF oder TXT · max. 10 Dateien · je max. 5 MB)</label>
+    <label for="files">Dokumente hochladen (PDF oder TXT · max. 10 Dateien · je max. 5 MB)</label>
     <input type="file" id="files" accept=".pdf,.txt" multiple disabled
       style="background:var(--panel2);border:1px solid var(--line);border-radius:7px;padding:8px;width:100%">
     <div id="uploadErr"></div>

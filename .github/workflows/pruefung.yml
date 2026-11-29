@@ -1,0 +1,50 @@
+name: Prüfung
+
+# Start von Hand über den Reiter „Actions". Für die automatische Prüfung bei jedem
+# Push die beiden Zeilen darunter um  push:  und  pull_request:  ergänzen.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  python:
+    name: Python ${{ matrix.python }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.11", "3.12"]
+    defaults:
+      run:
+        working-directory: FallKlar
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+          cache: pip
+          cache-dependency-path: FallKlar/requirements.txt
+      - name: Abhängigkeiten installieren
+        run: python -m pip install -r requirements.txt ruff
+      - name: Stil und Fehlerprüfung (ruff)
+        run: |
+          ruff check .
+          ruff format --check .
+      - name: Tests
+        run: python -m unittest -v
+
+  seiten:
+    name: HTML und Skripte
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Seiten prüfen
+        run: python3 .github/scripts/check_pages.py
